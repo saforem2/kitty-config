@@ -31,9 +31,12 @@ ln -s "$target" "$theme"
 # `kitty @ load-config` DOES repaint live, which is what we want.
 #
 # We target each instance's control socket directly. `listen_on` is set to
-# `unix:/tmp/kitty-{kitty_pid}` in kitty.conf, so sockets are `/tmp/kitty-<pid>`.
+# `unix:${HOME}/.local/state/kitty/kitty-{kitty_pid}` in kitty.conf. The old
+# `/tmp/kitty-<pid>` glob stays until every kitty started before 2026-12-01 has
+# restarted.
+mkdir -p "$HOME/.local/state/kitty"
 kitty_bin="/Applications/kitty.app/Contents/MacOS/kitty"
-for sock in /tmp/kitty-*(=N); do
+for sock in "$HOME"/.local/state/kitty/kitty-*(=N) /tmp/kitty-*(=N); do
     "$kitty_bin" @ --to "unix:$sock" load-config >/dev/null 2>&1
 done
 
