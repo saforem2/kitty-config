@@ -34,6 +34,15 @@ kitty.conf              # Main config — includes the files below
 | `sync-theme` | Script to sync dark/light theme with OS |
 | `themes/` | Theme definitions (dark + light) |
 
+## Glyph picker
+
+`alt+shift+x` (`kitty_mod+x`) opens an overlay running `glyphs` (from `~/.config/zsh/functions.zsh`):
+an fzf picker over Nerd Font glyphs (`nerd-glyphs`), Unicode (`uni`), and emoji, with
+preview. Enter copies the glyph to the clipboard.
+
+Requires: `fzf`, `go install zgo.at/uni/v2@latest`, and the cached `~/.cache/nerd-fonts/glyphnames.json`
+(auto-fetched by `nerd-glyphs` on first run; refresh with `nerd-glyphs --update`).
+
 ## Kittens
 
 | Kitten | Binding | Description |
