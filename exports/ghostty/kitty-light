@@ -1,0 +1,26 @@
+# kitty-light — exported from kitty themes/theme-light.conf (do not hand-edit)
+# Regenerate: kitty-config/theme-convert.py
+
+background = #ffffff
+foreground = #4c4f69
+cursor-color = #ff1a8f
+cursor-text = #eff1f5
+selection-background = #99ff99
+selection-foreground = #000000
+
+palette = 0=#cccccc
+palette = 1=#ff1744
+palette = 2=#00b300
+palette = 3=#ff794e
+palette = 4=#0068fe
+palette = 5=#651fff
+palette = 6=#00b2ff
+palette = 7=#777777
+palette = 8=#666666
+palette = 9=#ff4bd3
+palette = 10=#00acb0
+palette = 11=#ffd43b
+palette = 12=#2196f3
+palette = 13=#844cff
+palette = 14=#25cac8
+palette = 15=#7b8799

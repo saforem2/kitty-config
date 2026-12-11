@@ -1,0 +1,24 @@
+# kitty-dark — exported from kitty themes/theme-dark.conf (do not hand-edit)
+# Regenerate: kitty-config/theme-convert.py
+
+background = #1c1c1c
+foreground = #cccccc
+selection-background = #ffff00
+selection-foreground = #1c1c1c
+
+palette = 0=#555555
+palette = 1=#fc1a70
+palette = 2=#43bf58
+palette = 3=#ffff00
+palette = 4=#00b3e3
+palette = 5=#ff00ff
+palette = 6=#84d6eb
+palette = 7=#cccccc
+palette = 8=#999999
+palette = 9=#ff5252
+palette = 10=#b1ff59
+palette = 11=#f2ab47
+palette = 12=#b388ff
+palette = 13=#ef7fff
+palette = 14=#38d9a9
+palette = 15=#ffffff
